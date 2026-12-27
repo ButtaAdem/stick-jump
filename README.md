@@ -115,10 +115,10 @@ P = pause. Esc = menu.
 ```bash
 git clone https://github.com/ButtaAdem/stick-jump.git
 cd stick-jump
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open http://localhost:8000. You can also just double-click `index.html`.
+Then open http://localhost:8000. You can also just double-click `index.html`. `--bind 127.0.0.1` keeps it on your own computer.
 
 The font comes from Google Fonts, so offline it looks a bit different.
 
@@ -164,8 +164,8 @@ Open `index.html` and search for these names.
 
 | You want to change | Look for |
 |---|---|
-| A hero's name, color, power or shout word | `HEROES` |
-| What a hero looks like | `drawHero()` |
+| A hero's name, power or shout word | `HEROES` |
+| What a hero looks like, colors too | `drawHero()` |
 | How a hero flies | `POW` |
 | A world's colors, buildings and ground | `THEMES` (`bg`, `pillar`, `cap`, `ground`) |
 | Music | `SONGS` and `LEAD` |
@@ -174,7 +174,7 @@ Open `index.html` and search for these names.
 | Warm-up, SUPER and FEVER times | `WARM`, `SUPER_TIME`, `FEVER_NEED`, `FEVER_TIME` |
 | Badges | `ACH`, and the `unlock()` calls |
 
-Refresh the page and you see your change.
+Refresh the page and you see your change. Made something cool? Fork it and send a pull request, or open an issue.
 
 ### Hero physics
 
@@ -190,7 +190,7 @@ This is the `POW` table. Ink and Red both use `shout`. The units are pixels and 
 
 - Voice mode: `g` is gravity, `lift` is how hard your voice pushes, `drag` slows you down, `up` and `down` are speed limits.
 - Tap and 2 Player: `tg` is gravity, `tv` is the speed a tap gives you.
-- Lasso Lou has his own rope code in `stepPlayer()` and `throwLasso()`.
+- Lasso Lou has his own rope code in `stepPlayer()` and `throwLasso()`. He always falls with `g`, so his `tg` does nothing.
 - `g` divided by `lift` is how loud you have to be to hover. It is about 0.37 for every hero with a `lift`, so voice feels fair.
 
 ## Tests
