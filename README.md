@@ -10,6 +10,7 @@ A comic-book flying game in your browser. Pick a stick figure, pick a world, and
 <img src="pictures/duo.gif" width="32%" alt="Two players racing in Sky High, Lasso Lou and Jet Jo">
 <img src="pictures/boss.gif" width="32%" alt="A boss building with a sliding gap in Pop City">
 </p>
+
 This page is the whole project: what I wanted, what was hard, how it works, and how to make it your own.
 
 ## Contents
@@ -69,6 +70,7 @@ Everything you pick is on one page. The little pictures are drawn by the game it
 <td align="center" width="50%"><img src="pictures/lobby-worlds.jpg" width="100%" alt="Step 2, pick your world: Ink, Pop City, Night City and Sky High"></td>
 </tr>
 </table>
+
 <table>
 <tr>
 <td align="center" width="33%"><img src="pictures/lobby-play-tap.jpg" width="100%" alt="Step 3 with Tap selected"></td>
@@ -76,12 +78,14 @@ Everything you pick is on one page. The little pictures are drawn by the game it
 <td align="center" width="33%"><img src="pictures/lobby-play-duo.jpg" width="100%" alt="Step 3 with 2 Player selected, showing the second hero picker"></td>
 </tr>
 </table>
+
 <table>
 <tr>
 <td align="center" width="50%"><img src="pictures/lobby-settings.jpg" width="100%" alt="Settings: music and sound effects"></td>
 <td align="center" width="50%"><img src="pictures/lobby-badges.jpg" width="100%" alt="Badges: First Flight, Ten Club and Boss Breaker unlocked, five still grey"></td>
 </tr>
 </table>
+
 ## The heroes
 
 Six heroes. Every one works in every world.
@@ -99,6 +103,7 @@ Six heroes. Every one works in every world.
 <td align="center" width="33%"><b>Lil Bean</b><br><img src="pictures/hero-bean.gif" width="100%" alt="Lil Bean in play: Propeller hat. Louder means a faster spin."><br>Propeller hat. Louder means a faster spin.<br><i>SUPER: BUBBLE</i></td>
 </tr>
 </table>
+
 ## The worlds
 
 ![The 4 worlds side by side: Ink, Pop City, Night City and Sky High](pictures/worlds-lineup.png)
@@ -110,12 +115,14 @@ Six heroes. Every one works in every world.
 <td align="center" width="25%"><b>Sky High</b><br><img src="pictures/world-sky.jpg" width="100%" alt="Sky High in play: stone columns above the clouds"><br>Wind gusts push you</td>
 </tr>
 </table>
+
 Two worlds do something to you, not just look different:
 
 <p align="center">
 <img src="pictures/gust.gif" width="40%" alt="A wind gust in Sky High pushing Captain Cape, with white wind lines">
 <img src="pictures/lightning.jpg" width="40%" alt="Lightning lighting up Night City">
 </p>
+
 Far layers move slower than near ones. That is what makes flat drawings feel deep. Each world also has its own song, made live in code.
 
 ## How to play
@@ -132,6 +139,7 @@ Pick a hero, a world and how you play. Hit PLAY.
 <img src="pictures/screen-ready.jpg" width="40%" alt="Start card in Pop City with the controls">
 <img src="pictures/close-call.jpg" width="40%" alt="Red scraping past a building with a CLOSE CALL burst">
 </p>
+
 ### Voice
 
 - Allow the mic. Try the mic test in the lobby first.
@@ -149,6 +157,7 @@ The mic sound stays in your browser. It is never recorded and never sent anywher
 <td align="center" width="33%"><img src="pictures/voice-stuck.jpg" width="100%" alt="Voice mode while quiet: Ink on the ground against a building, stuck, get into the gap"><br>Stuck, not dead</td>
 </tr>
 </table>
+
 The voice pictures use a scripted loudness, so a bot could "shout" for the camera.
 
 ### 2 Player
@@ -162,6 +171,7 @@ One screen, one race.
 <img src="pictures/duo.gif" width="40%" alt="Two players racing with separate scores in Sky High">
 <img src="pictures/screen-duo-over.jpg" width="40%" alt="End of a 2-player race: P2 WINS, with both scores">
 </p>
+
 ### On a phone
 
 The whole screen is the button, so you don't have to aim.
@@ -173,6 +183,7 @@ The whole screen is the button, so you don't have to aim.
 <td align="center" width="33%"><img src="pictures/phone-wide.jpg" width="100%" alt="A 2-player race on a phone held sideways"><br>Sideways, 2 players</td>
 </tr>
 </table>
+
 These are Chrome's phone mode on a computer, not a real phone.
 
 ## Stars, bosses and powers
@@ -184,12 +195,14 @@ These are Chrome's phone mode on a computer, not a real phone.
 <td align="center" width="33%"><img src="pictures/boss.gif" width="100%" alt="Red BOSS building with a gap that slides up and down"><br><b>BOSS</b><br>Every 10th building. Its gap slides</td>
 </tr>
 </table>
+
 <table>
 <tr>
 <td align="center" width="50%"><img src="pictures/fever.jpg" width="100%" alt="FEVER in voice mode: the colors flip and points are doubled"><br><b>FEVER</b><br>Voice only. Stay loud 3 seconds for double points</td>
 <td align="center" width="50%"><img src="pictures/ghost.jpg" width="100%" alt="A faded BEST figure flying next to Ink"><br><b>Ghost</b><br>Your best run flies next to you</td>
 </tr>
 </table>
+
 ### Scoring
 
 | What you do | Points | Adds to combo |
@@ -223,6 +236,7 @@ These are Chrome's phone mode on a computer, not a real phone.
 <img src="pictures/screen-pause.jpg" width="40%" alt="Pause box with RESUME and END RUN">
 <img src="pictures/screen-over.jpg" width="40%" alt="Game over card made like a comic cover: score, best, stats, NEW BEST stamp, badges">
 </p>
+
 ## How it was built
 
 Versions 1 to 6 took one day. Version 7, a few days later, made it ready for strangers.
@@ -253,6 +267,7 @@ Below, the colored lines are drawn on for this page: pink is what could hit you,
 <img src="pictures/bug-caps-before.jpg" width="40%" alt="Before: the hero circle overlaps the black cap but not the pink hit box">
 <img src="pictures/bug-caps-after.jpg" width="40%" alt="After: a green hit box covers the cap, so it counts">
 </p>
+
 ### Mic settings showed in Tap mode
 
 The page hid them, but a style rule showed them again. One line of CSS fixed it: `.row[hidden]{display:none}`. The "before" picture is the bug made again by switching that line off.
@@ -263,6 +278,7 @@ The page hid them, but a style rule showed them again. One line of CSS fixed it:
 <td align="center" width="50%"><img src="pictures/bug-mic-after.jpg" width="100%" alt="After: Tap is selected and no mic rows show"><br>After</td>
 </tr>
 </table>
+
 ### The rest
 
 | Problem | Why | Fix |
@@ -336,6 +352,7 @@ Each building is 4 boxes: top, bottom and two caps. Here they are drawn over the
 <img src="pictures/diagram-hitbox.jpg" width="40%" alt="Hit boxes drawn over the game: pink boxes on the buildings, green on the caps, a circle on the hero">
 <img src="pictures/diagram-reach.jpg" width="40%" alt="A blue line on the next building showing how far up or down its gap is allowed to be">
 </p>
+
 On the right, the blue line shows where the next gap was allowed to be, measured from the gap before it.
 
 ### From your voice to lift
