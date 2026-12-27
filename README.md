@@ -95,7 +95,7 @@ P = pause. Esc = menu.
 - **Combo.** Every 3 combo adds one to your multiplier, up to x4. A combo runs out after 4 seconds with nothing new.
 - **SUPER.** 3 stars. You fly through everything for 5 seconds.
 - **FEVER.** Voice mode only. Stay loud for 3 seconds to get double points for 6 seconds.
-- **BEST ghost.** A faded figure flies your best run next to you.
+- **BEST ghost.** A faded figure flies your best run next to you (not in 2 Player).
 
 ### Badges
 
@@ -191,7 +191,7 @@ This is the `POW` table. Ink and Red both use `shout`. The units are pixels and 
 - Voice mode: `g` is gravity, `lift` is how hard your voice pushes, `drag` slows you down, `up` and `down` are speed limits.
 - Tap and 2 Player: `tg` is gravity, `tv` is the speed a tap gives you.
 - Lasso Lou has his own rope code in `stepPlayer()` and `throwLasso()`.
-- `g` divided by `lift` is how loud you have to be to hover. It is about 0.37 for everyone, so voice feels fair.
+- `g` divided by `lift` is how loud you have to be to hover. It is about 0.37 for every hero with a `lift`, so voice feels fair.
 
 ## Tests
 
