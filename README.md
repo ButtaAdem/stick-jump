@@ -13,8 +13,8 @@ One HTML file. No libraries. No installs.
 **Pick 1 of 6 heroes and 1 of 4 worlds.** Every hero works in every world.
 
 <p align="center">
-<img src="pictures/lobby.jpg" width="49%" alt="The lobby: a yellow comic page with cards for the six heroes and the start of the world picker">
-<img src="pictures/lil-bean.png" width="35%" alt="Lil Bean with a propeller hat flying through Night City in the rain, score 11">
+<img src="pictures/lobby.jpg" width="44%" alt="The lobby: a yellow comic page with cards for the six heroes and the start of the world picker">
+<img src="pictures/lil-bean.png" width="38%" alt="Lil Bean with a propeller hat flying through Night City in the rain, score 11">
 </p>
 
 ![The 6 heroes: Ink, Red, Captain Cape, Jet Jo, Lasso Lou and Lil Bean](pictures/heroes-lineup.png)
@@ -49,10 +49,10 @@ One HTML file. No libraries. No installs.
 <p align="center">
 <img src="pictures/super.jpg" width="32%" alt="SUPER mode: Lil Bean inside a protective bubble in Night City">
 <img src="pictures/voice.jpg" width="32%" alt="Voice mode: Ink flying in Pop City with a volume meter on the left, driven by a test tone">
-<img src="pictures/phone.jpg" width="27%" alt="The game on a phone screen, with a CLOSE CALL burst and the MENU and PAUSE buttons">
+<img src="pictures/phone.jpg" width="24%" alt="The game on a phone screen, with a CLOSE CALL burst and the MENU and PAUSE buttons">
 </p>
 
-![Two players racing in Sky High](pictures/two-player.png)
+<p align="center"><img src="pictures/two-player.png" width="320" alt="Two players racing in Sky High: Lasso Lou as P1 and Jet Jo as P2"></p>
 
 ## How to play
 
