@@ -19,7 +19,7 @@ This page is the whole project: what I wanted, what was hard, how it works, and 
 - [The lobby](#the-lobby)
 - [The heroes](#the-heroes)
 - [The worlds](#the-worlds)
-- [Three ways to play](#three-ways-to-play)
+- [How to play](#how-to-play)
 - [Stars, bosses and powers](#stars-bosses-and-powers)
 - [Menus and screens](#menus-and-screens)
 - [How it was built](#how-it-was-built)
@@ -118,7 +118,7 @@ Two worlds do something to you, not just look different:
 </p>
 Far layers move slower than near ones. That is what makes flat drawings feel deep. Each world also has its own song, made live in code.
 
-## Three ways to play
+## How to play
 
 Pick a hero, a world and how you play. Hit PLAY.
 
